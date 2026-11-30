@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Missão PMPR — Estudos & TAF</title>
+  <meta name="description" content="Organização de estudos, revisões, TAF e relatórios de evolução para o concurso de Soldado PMPR.">
+  <meta name="theme-color" content="#0b1018">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Missão PMPR">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="main">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 2l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 15.6 6.6 18.5l1.2-6L3.3 8.3l6.1-.7L12 2z" fill="#e0b84a"/></svg>
+          </div>
+        </div>
+        <h1 id="pageTitle">Início<span class="sub" id="pageSub"></span></h1>
+        <button class="iconbtn" id="btnQuickAdd" aria-label="Registrar estudo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+        </button>
+      </header>
+      <main class="view" id="view"></main>
+    </div>
+  </div>
+  <nav class="bottomnav" id="bottomnav"></nav>
+  <button class="timer-float hidden" id="timerFloat"></button>
+  <div class="tip hidden" id="tip"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
